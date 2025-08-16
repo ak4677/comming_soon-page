@@ -1,0 +1,56 @@
+
+body{
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background: #000; /* dark background makes neon pop */
+    color: #fff;
+}
+.container{
+    margin: 0;
+    padding: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 2px solid rgb(218, 128, 158);
+    border-radius: 5px;
+    gap: 10px;
+    background: rgba(0, 0, 0, 0.8);
+    box-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+}
+.timer{
+    display: flex;
+    gap: 10px;
+}
+.timer div{
+    margin: 5px;
+    padding: 5px;
+    text-align: center;
+    border: 2px solid #ff00ff;
+    background-color: #111;
+    border-radius: 5px;
+    height: 70px;
+    width: 60px;
+    color: #0ff;
+    font-weight: bold;
+    box-shadow: 0 0 15px #ff00ff, 0 0 25px #ff00ff;
+}
+.timer p{
+    font-size: 40px;
+    line-height: 80px;
+    margin: 0;
+    color: #fff;
+    text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+}
+.time-box{
+    display: flex;
+    flex-direction: column;
+}
+.time{
+    padding: 2px;
+    font-size: 40px;
+    color: #0ff;
+    text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff;
+}
